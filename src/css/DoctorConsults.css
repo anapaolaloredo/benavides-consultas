@@ -1,0 +1,310 @@
+.page-container {
+    padding: 20px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between; /* Título a la izq, Botones a la der */
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap; /* Permite que bajen si no caben en celular */
+    gap: 15px;
+}
+
+.page-title {
+    color: #00205B; /* Azul oscuro corporativo */
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Botón Agendar */
+.btn-agendar {
+    background-color: #bf4b43; /* Rojo terracota */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Buscador */
+.search-wrapper {
+    position: relative;
+}
+
+.search-input {
+    padding: 8px 30px 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.search-icon {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: #888;
+}
+
+/* --- ESTILOS DE TABS --- */
+.tabs-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.tab-btn {
+    background: none;
+    border: 1px solid #00205B;
+    border-radius: 20px; /* Bordes muy redondos tipo pastilla */
+    padding: 8px 20px;
+    color: #00205B;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tab-btn.active {
+    background-color: #00205B; /* Azul si está activo */
+    color: white;
+}
+
+/* --- ESTILOS DEL MODAL (BOX) --- */
+
+.box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 900px; /* Mucho más ancho para que quepan 2 columnas */
+    max-width: 95vw; /* Para que no se salga en pantallas pequeñas */
+    background-color: #ffffff; /* Blanco puro como la imagen */
+    border-radius: 20px; /* Sin comillas */
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 30px 40px;
+    outline: none; /* Quita el borde azul de selección por defecto */
+    font-family: 'Arial', sans-serif;
+    max-height: 90vh;
+    overflow-y: auto; /* Scroll si la pantalla es muy bajita */
+}
+
+.modal-title {
+    color: #00205B;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+/* Layout General del Modal */
+.modal-body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modal-row {
+    display: flex;
+    gap: 40px; /* Espacio entre columnas */
+}
+
+/* --- SECCIÓN SUPERIOR (Calendario y Horas) --- */
+.top-section {
+    align-items: flex-start;
+}
+
+.date-picker-container {
+    flex: 1;
+    /* Ajustes para forzar al DatePicker a verse limpio si es necesario */
+}
+
+.available-hours {
+    flex: 0.8; /* Ocupa un poco menos que el calendario */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 20px; /* Para alinear visualmente con los días del calendario */
+}
+
+.hour-btn {
+    background-color: white;
+    border: 2px solid #4a6ee0; /* Azul brillante */
+    color: #00205B;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.hour-btn:hover {
+    background-color: #f0f4ff;
+}
+
+.hour-btn.active {
+  background: #4CAF50;
+  color: white;
+}
+
+/* --- SECCIÓN INFERIOR (Formularios) --- */
+.form-section {
+    margin-top: 10px;
+}
+
+.form-column {
+    flex: 1; /* Ambas columnas miden lo mismo */
+    display: flex;
+    flex-direction: column;
+}
+
+.form-column h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.modal-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.checkbox-group div {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.checkbox-group input {
+    margin-right: 5px;
+    transform: scale(1.2);
+}
+
+/* Buscador interno con lupa */
+.search-input-wrapper {
+    position: relative;
+}
+.search-input-wrapper input {
+    width: 100%;
+    padding-right: 30px;
+}
+.search-input-wrapper span {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+/* --- FOOTER Y BOTÓN CONFIRMAR --- */
+.column-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Empuja el botón al final */
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end; /* Alinea a la derecha */
+    margin-top: 20px;
+}
+
+.btn-confirmar {
+    background-color: #bf4b43; /* Rojo terracota */
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-confirmar:hover {
+    background-color: #a63f38;
+}
+
+/* RESPONSIVE PARA EL MODAL */
+@media (max-width: 800px) {
+    .box {
+        width: 90%;
+        padding: 20px;
+    }
+    .modal-row {
+        flex-direction: column; /* Todo en una columna en celular */
+        gap: 20px;
+    }
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #e0e0e0;
+    margin-bottom: 30px;
+}
+
+/* --- GRID SYSTEM (Aquí está lo que pediste) --- */
+.consults-grid {
+    display: grid;
+    /* Por defecto (escritorio): 2 columnas de igual tamaño */
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; /* Espacio entre tarjetas */
+}
+
+/* --- MEDIA QUERIES (Responsividad) --- */
+
+/* Tablet y Celular (menos de 900px de ancho) */
+@media (max-width: 900px) {
+    .consults-grid {
+        /* Cambiamos a 1 sola columna para que no se vea apretado */
+        grid-template-columns: 1fr;
+    }
+
+    .page-container {
+        padding: 15px;
+    }
+}
+
+/* Celular pequeño (menos de 600px) */
+@media (max-width: 360) {
+    .header-row {
+        flex-direction: column; /* Apila título y botones verticalmente */
+        align-items: flex-start;
+    }
+    
+    .header-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .search-input {
+        width: 100%; /* Buscador full width */
+    }
+}

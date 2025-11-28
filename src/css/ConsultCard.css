@@ -1,0 +1,99 @@
+.consult-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0; 
+    border-radius: 8px; 
+    padding: 20px 25px;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    max-width: 800px; 
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.patient-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222;
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.status-label {
+    color: #007bff;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.history-link {
+    font-size: 12px;
+    color: #333;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+.card-body {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.info-row {
+    margin: 4px 0;
+}
+
+.info-row strong, 
+.info-block strong {
+    font-weight: 700;
+    color: #000;
+    margin-right: 5px;
+}
+
+.info-block {
+    margin: 4px 0;
+}
+
+.motive-list {
+    margin: 0;
+    padding-left: 25px; 
+    list-style-type: disc;
+}
+
+.motive-list li {
+    margin-bottom: 2px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: flex-end; 
+    margin-top: 15px;
+}
+
+.btn-receta {
+    background-color: #bf4b43;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-receta:hover {
+    background-color: #a63f38; 
+}

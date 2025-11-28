@@ -1,0 +1,60 @@
+/* Reset básico para asegurar consistencia */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Separa el logo de los enlaces */
+  align-items: center; /* Alinea verticalmente al centro */
+  padding: 10px 40px; /* Espaciado interno: arriba/abajo, izq/der */
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5; /* La línea gris sutil abajo */
+  font-family: 'Arial', sans-serif; /* Fuente similar a la imagen */
+}
+
+/* Corrección del typo en tu JSX: .navbar-brand */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 50px; /* Ajusta esto al tamaño real de tu SVG */
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Espacio entre los enlaces */
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #00205B; /* El azul oscuro característico de Benavides */
+  font-weight: 700; /* Texto en negrita */
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #e31c23; /* Un efecto rojo al pasar el mouse (opcional) */
+}
+
+/* Opcional: Estilo para los separadores "|" si decides dejarlos */
+.navbar-links span {
+  color: #00205B;
+  opacity: 0.3; /* Hacerlos más sutiles */
+}
+
+/* Estilo para el icono de hamburguesa (si lo agregas después) */
+.menu-icon {
+  font-size: 24px;
+  color: #00205B;
+  cursor: pointer;
+  margin-left: 20px;
+}
